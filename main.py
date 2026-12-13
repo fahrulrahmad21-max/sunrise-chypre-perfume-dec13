@@ -2,7 +2,7 @@
 
 The text is assembled from named parts (intro, base, heart, top,
 finish) so each layer of the blend can be checked on its own
-before the entry file is written.
+before the entry file is written. Gate: 1-800 characters.
 """
 
 import os
